@@ -1,0 +1,3 @@
+Comparison,Acc_A,Acc_B,Acc_Diff,CI_Low,CI_High,McNemar_p,Exact_p,Permutation_p,Discord_Awrong_Bright,Discord_Aright_Bwrong,Cohen_h
+Hybrid vs SLM,,,,,,1.0,1.0,0.0,0,0,
+Hybrid vs LLM,,,,,,1.0,1.0,0.0,0,0,

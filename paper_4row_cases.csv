@@ -1,0 +1,4 @@
+Case Type,Question,Generated Answer,Ground Truth,SLM,LLM,Router Used LLM,Final
+Easy Reject,What genre of music is the solo artist that contributed to Real Damage a variant of?,punk rock,synth-pop,0,0,0,0
+Router Rescue,When was the director of King of the Dancehall born?,1995,"October 8, 1980",1,0,1,0
+Router Rescue,Jake David Shapiro was best know for being the screenwriter of a film directed by who?,Cameron,Roger Christian,1,0,1,0

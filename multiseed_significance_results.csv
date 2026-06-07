@@ -1,0 +1,3 @@
+Comparison,Acc_A,Acc_B,Diff,CI_Low,CI_High,McNemar_p,Exact_p,Perm_p,Disc_Awrong_Bright,Disc_Aright_Bwrong
+Hybrid vs SLM,0.5875,0.5117,0.0759,0.0567,0.0958,3.4372504842394846e-13,5.761122611124854e-14,0.0,31,122
+Hybrid vs LLM,0.5875,0.5908,-0.0033,-0.0075,0.0,0.22067136191984704,0.21875,0.2222,5,1

@@ -1,0 +1,18 @@
+# Core
+numpy==1.26.4
+scikit-learn==1.4.2
+
+# HuggingFace
+transformers==4.40.2
+datasets==2.19.1
+sentence-transformers==2.7.0
+
+# Torch (choose CPU or GPU below)
+torch==2.2.2
+
+# OpenRouter / OpenAI SDK
+openai==1.30.1
+
+# Utils
+tqdm==4.66.4
+matplotlib==3.8.4

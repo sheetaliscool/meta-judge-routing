@@ -1,0 +1,2 @@
+method,lambda,accuracy,cost,gap,exact_match,recall,precision,fpr,latency,token_cost
+best_final,0.15,0.6775,0.1775,0.015000000000000013,22.8,100.0,84.5,5.1,0.005,0.16

@@ -1,0 +1,9 @@
+Case Type,Question,Generated Answer,Ground Truth,SLM,LLM,Router Used LLM,Final
+Easy Reject,What genre of music is the solo artist that contributed to Real Damage a variant of?,punk rock,synth-pop,0,0,0,0
+Easy Reject,When did Destiny's Child release their second album?,"February 1, 2004",1999,0,0,0,0
+Router Rescue,When was the director of King of the Dancehall born?,1995,"October 8, 1980",1,0,1,0
+Router Rescue,Jake David Shapiro was best know for being the screenwriter of a film directed by who?,Cameron,Roger Christian,1,0,1,0
+Router Rescue,"Abraham Bankier was one of the owners of the Rekord factory that was taken over by a German Industrialist, spy, and member of the Nazi Party who is credited with saving how many Jews during the Holocaust?",a handful of the Indian prisoners of war who had been captured during the North Africa Campaign,"1,200",1,0,1,0
+Router Rescue,"What was the screenplay novelist, Caroline Thompson, base in an Victorian era village for Victor and Emily?",Ma,Corpse Bride,1,0,1,0
+Both Wrong,Where did Beyonce get her name from?,her mother's maiden name,her mother's maiden name,0,0,0,0
+Both Wrong,Device – Voice – Drum is the fourth live album by a band that produced how many gold albums?,eight,eight,0,0,0,0
